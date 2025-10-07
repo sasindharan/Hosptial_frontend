@@ -1,0 +1,5 @@
+{
+  "name": "HealthGlobe Health ID",
+  "description": "A globally accessible health record platform that provides a unique Global Health ID for every patient, enabling secure, permission-based access to their entire medical history.",
+  "requestFramePermissions": []
+}
